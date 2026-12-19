@@ -479,3 +479,24 @@ SmartFind - Helping people reconnect with their lost belongings.
 
 
 
+
+## Application Screenshots
+
+### Home Page
+![SmartFind Home](docs/screenshots/home.png)
+
+### Community Reports
+![Lost and Found Reports](docs/screenshots/reports.png)
+
+### User Login
+![Login](docs/screenshots/login.png)
+
+### User Registration
+![Registration](docs/screenshots/registration.png)
+
+### My Reports
+![My Reports](docs/screenshots/my-reports.png)
+
+### My Claims
+![My Claims](docs/screenshots/my-claims.png)
+
