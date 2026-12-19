@@ -88,72 +88,37 @@ The platform connects people who have lost belongings with people who have found
 
 
 
-```text
-
 SmartFind/
-
-â”œâ”€â”€ backend/
-
-â”‚   â”œâ”€â”€ config/
-
-â”‚   â”‚   â””â”€â”€ db.js
-
-â”‚   â”œâ”€â”€ middleware/
-
-â”‚   â”‚   â””â”€â”€ auth.js
-
-â”‚   â”œâ”€â”€ models/
-
-â”‚   â”‚   â”œâ”€â”€ Claim.js
-
-â”‚   â”‚   â”œâ”€â”€ Item.js
-
-â”‚   â”‚   â””â”€â”€ User.js
-
-â”‚   â”œâ”€â”€ routes/
-
-â”‚   â”‚   â”œâ”€â”€ auth.js
-
-â”‚   â”‚   â”œâ”€â”€ claims.js
-
-â”‚   â”‚   â””â”€â”€ items.js
-
-â”‚   â”œâ”€â”€ app.js
-
-â”‚   â”œâ”€â”€ server.js
-
-â”‚   â””â”€â”€ package.json
-
-â”‚
-
-â”œâ”€â”€ frontend/
-
-â”‚   â”œâ”€â”€ src/
-
-â”‚   â”‚   â”œâ”€â”€ components/
-
-â”‚   â”‚   â”‚   â””â”€â”€ Auth.jsx
-
-â”‚   â”‚   â”œâ”€â”€ services/
-
-â”‚   â”‚   â”‚   â””â”€â”€ api.js
-
-â”‚   â”‚   â”œâ”€â”€ App.jsx
-
-â”‚   â”‚   â”œâ”€â”€ App.css
-
-â”‚   â”‚   â””â”€â”€ ...
-
-â”‚   â””â”€â”€ package.json
-
-â”‚
-
-â”œâ”€â”€ .gitignore
-
-â””â”€â”€ README.md
-
-```
-
+├── backend/
+│   ├── config/
+│   │   └── db.js
+│   ├── middleware/
+│   │   └── auth.js
+│   ├── models/
+│   │   ├── Claim.js
+│   │   ├── Item.js
+│   │   └── User.js
+│   ├── routes/
+│   │   ├── auth.js
+│   │   ├── claims.js
+│   │   └── items.js
+│   ├── app.js
+│   ├── server.js
+│   └── package.json
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   │   └── Auth.jsx
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   └── ...
+│   └── package.json
+│
+├── .gitignore
+└── README.md
 
 
 ## Installation and Setup
